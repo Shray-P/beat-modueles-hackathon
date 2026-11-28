@@ -1,3 +1,38 @@
 [gd_scene format=3 uid="uid://c81yiuoc2iku"]
 
+[ext_resource type="Texture2D" uid="uid://bo8k3d7svo4fe" path="res://assets/source.png" id="1_jwqwb"]
+[ext_resource type="Script" uid="uid://6pee8htowpvg" path="res://components/source.gd" id="1_tjpty"]
+
+[sub_resource type="Theme" id="Theme_4cc64"]
+default_font_size = 96
+
+[sub_resource type="Theme" id="Theme_qqj0m"]
+default_font_size = 24
+
 [node name="Source" type="Node2D" unique_id=456064508]
+script = ExtResource("1_tjpty")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=501790475]
+texture_filter = 1
+offset_right = 492.0
+offset_bottom = 446.0
+texture = ExtResource("1_jwqwb")
+
+[node name="Title" type="Label" parent="." unique_id=2054744681]
+unique_name_in_owner = true
+offset_left = 32.0
+offset_top = 27.0
+offset_right = 208.0
+offset_bottom = 72.0
+theme = SubResource("Theme_4cc64")
+theme_override_font_sizes/font_size = 32
+text = "Source title"
+
+[node name="Text" type="Label" parent="." unique_id=1389642595]
+unique_name_in_owner = true
+offset_left = 35.0
+offset_top = 81.0
+offset_right = 264.0
+offset_bottom = 183.0
+theme = SubResource("Theme_qqj0m")
+text = "Source title"
