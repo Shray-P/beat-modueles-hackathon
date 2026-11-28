@@ -1,8 +1,5 @@
 extends Control
 
-
-# Called when the node enters the scene tree for the first time.
-
 class SourceData:
 	var name: String
 	var text: String
@@ -17,7 +14,8 @@ var sources: Array[SourceData] = [
 	SourceData.new("SOURCE1", "text1"),
 	SourceData.new("SOURCE2", "text2")
 ]
-	
+
+# Called when the node enters the scene tree for the first time.
 func _ready() -> void:	
 	for s in sources:
 		var button = Button.new()
@@ -37,3 +35,6 @@ func _open_source(source_data: SourceData):
 	source.text = source.text
 	
 	add_child(source)
+	
+func _on_button_pressed() -> void:
+	print("Button Pressed!")
