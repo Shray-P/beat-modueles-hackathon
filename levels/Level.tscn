@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://b5rvwqsr2nkv1"]
 
 [ext_resource type="Script" uid="uid://bvd170xyoayh6" path="res://levels/level.gd" id="1_rlxyy"]
-[ext_resource type="Texture2D" uid="uid://cedwmv1bas448" path="res://assets/school_desk.jpg" id="1_xubwl"]
 [ext_resource type="PackedScene" uid="uid://w3qp8qgk0adh" path="res://components/phone/phone.tscn" id="2_0ydld"]
+[ext_resource type="Texture2D" uid="uid://dt0pcpkie01c5" path="res://assets/desk.png" id="2_n5p7m"]
 [ext_resource type="Texture2D" uid="uid://7j6eudgkhepk" path="res://assets/button.png" id="4_n5p7m"]
 
 [sub_resource type="GDScript" id="GDScript_eelho"]
@@ -30,9 +30,10 @@ func _on_pressed() -> void:
 script = ExtResource("1_rlxyy")
 
 [node name="background" type="Sprite2D" parent="." unique_id=1569689743]
-position = Vector2(575.5, 324.00006)
-scale = Vector2(1.887255, 1.597052)
-texture = ExtResource("1_xubwl")
+texture_filter = 1
+position = Vector2(580.2301, 326.22363)
+scale = Vector2(9.027655, 10.024262)
+texture = ExtResource("2_n5p7m")
 
 [node name="Phone" parent="." unique_id=1509365099 instance=ExtResource("2_0ydld")]
 position = Vector2(378, 8)
