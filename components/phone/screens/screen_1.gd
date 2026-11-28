@@ -11,8 +11,7 @@ class SourceData:
 const Source = preload("res://components/source.tscn")
 
 var sources: Array[SourceData] = [
-	SourceData.new("SOURCE1", "text1"),
-	SourceData.new("SOURCE2", "text2")
+
 ]
 
 # Called when the node enters the scene tree for the first time.
