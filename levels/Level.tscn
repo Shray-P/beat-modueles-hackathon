@@ -121,5 +121,4 @@ Goldfish have a memory span of at least three months and can distinguish between
 autowrap_mode = 3
 
 [connection signal="pressed" from="FalseButton" to="." method="_on_button_pressed"]
-[connection signal="pressed" from="TrueButton" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="TrueButton" to="TrueButton" method="_on_pressed"]
