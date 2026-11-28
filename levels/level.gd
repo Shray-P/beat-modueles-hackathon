@@ -5,7 +5,6 @@ var score: int = 0
 @onready var score_label = $CanvasLayer/ScoreLabel
 @onready var button: Button = $Button
 
-
 func _ready():
 	update_score()
 

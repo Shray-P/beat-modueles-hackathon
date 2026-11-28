@@ -7,6 +7,7 @@
 
 [sub_resource type="GDScript" id="GDScript_eelho"]
 script/source = "extends Button
+@onready var error_message: Label = $\"../TrueButton/ErrorMessage\"
 
 
 # Called when the node enters the scene tree for the first time.
@@ -20,7 +21,8 @@ func _process(delta: float) -> void:
 
 
 func _on_pressed() -> void:
-	print(\"Button was pressed!\")
+	error_message.visible = true
+	print(\"Button Pressed!\")
 	
 "
 
@@ -33,7 +35,7 @@ scale = Vector2(1.887255, 1.597052)
 texture = ExtResource("1_xubwl")
 
 [node name="Phone" parent="." unique_id=1509365099 instance=ExtResource("2_0ydld")]
-position = Vector2(378, 198)
+position = Vector2(378, 16)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1778520539]
 
@@ -41,25 +43,25 @@ position = Vector2(378, 198)
 anchors_preset = -1
 anchor_right = 0.1
 anchor_bottom = 0.068
-offset_left = 630.0
-offset_top = 246.0
-offset_right = 575.8
-offset_bottom = 224.936
+offset_left = 852.0
+offset_top = 76.0
+offset_right = 797.8
+offset_bottom = 54.935997
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
 text = "Score: 0"
 
-[node name="Button" type="Button" parent="." unique_id=1908062204]
-offset_left = 404.0
-offset_top = 515.0
-offset_right = 476.0
-offset_bottom = 555.0
+[node name="FalseButton" type="Button" parent="." unique_id=1908062204]
+offset_left = 634.0
+offset_top = 538.0
+offset_right = 706.0
+offset_bottom = 578.0
 theme_override_font_sizes/font_size = 6
 icon = ExtResource("4_n5p7m")
 script = SubResource("GDScript_eelho")
 metadata/_edit_group_ = true
 
-[node name="Label" type="Label" parent="Button" unique_id=1613633624]
+[node name="FalseLabel" type="Label" parent="FalseButton" unique_id=1613633624]
 layout_mode = 0
 offset_left = 17.0
 offset_top = 9.0
@@ -68,4 +70,56 @@ offset_bottom = 32.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 text = "False"
 
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[node name="TrueButton" type="Button" parent="." unique_id=1424714102]
+offset_left = 457.0
+offset_top = 540.0
+offset_right = 529.0
+offset_bottom = 580.0
+theme_override_font_sizes/font_size = 6
+icon = ExtResource("4_n5p7m")
+script = SubResource("GDScript_eelho")
+metadata/_edit_group_ = true
+
+[node name="TrueLabel" type="Label" parent="TrueButton" unique_id=230131368]
+layout_mode = 0
+offset_left = 17.0
+offset_top = 9.0
+offset_right = 57.0
+offset_bottom = 32.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "True"
+
+[node name="ErrorMessage" type="Label" parent="TrueButton" unique_id=1414219084]
+visible = false
+layout_mode = 0
+offset_left = -45.0
+offset_top = -95.0
+offset_right = 304.0
+offset_bottom = -52.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 15
+text = "Sorry! But the answer you provided was wrong!"
+
+[node name="Source1" type="Label" parent="." unique_id=1092105718]
+offset_left = 414.0
+offset_top = 137.0
+offset_right = 770.0
+offset_bottom = 264.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Source 1:
+Goldfish are able to retain a spatial memory for at least six months, solving the task with increasing speed despite not performing the task for long periods of time"
+autowrap_mode = 3
+
+[node name="Source2" type="Label" parent="." unique_id=1124526093]
+offset_left = 415.0
+offset_top = 300.0
+offset_right = 771.0
+offset_bottom = 427.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+text = "Source 2:
+Goldfish have a memory span of at least three months and can distinguish between different shapes, colors, and sounds"
+autowrap_mode = 3
+
+[connection signal="pressed" from="FalseButton" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="TrueButton" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="TrueButton" to="TrueButton" method="_on_pressed"]
