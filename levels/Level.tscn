@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://b5rvwqsr2nkv1"]
 
 [ext_resource type="Texture2D" uid="uid://cedwmv1bas448" path="res://assets/school_desk.jpg" id="1_xubwl"]
+[ext_resource type="PackedScene" uid="uid://w3qp8qgk0adh" path="res://components/phone/phone.tscn" id="2_0ydld"]
 
 [node name="Level" type="Node2D" unique_id=996015701]
 
@@ -8,3 +9,6 @@
 position = Vector2(575.5, 324.00006)
 scale = Vector2(1.887255, 1.597052)
 texture = ExtResource("1_xubwl")
+
+[node name="Phone" parent="." unique_id=1509365099 instance=ExtResource("2_0ydld")]
+position = Vector2(520, 246)
