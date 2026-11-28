@@ -40,9 +40,6 @@ AI PI addresses this challenge by turning AI literacy into an interactive experi
 - **Godot Engine**
 - **GDScript**
 
-## 👥 Created At
-
-Developed during a hackathon hosted by **Beat Modules**, focused on exploring the social challenges and pressures affecting young people.
 
 ## 🚀 Our Vision
 
