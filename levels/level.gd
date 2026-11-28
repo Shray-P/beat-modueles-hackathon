@@ -1,11 +1,19 @@
-extends Node2D
+ extends Node2D
+
+var score: int = 0
+
+@onready var score_label = $CanvasLayer/ScoreLabel
+
+func _ready():
+	update_score()
+
+func add_points(points: int):
+	score += points
+	update_score()
+
+func update_score():
+	score_label.text = "Score: " + str(score)
 
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
+-
