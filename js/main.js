@@ -12,13 +12,13 @@ const screen = document.querySelector('.screen')
 const sourceContainer = document.querySelector('.source-container')
 document.querySelector('.statement').textContent = statement
 
-const overlay = document.createElement('div')
+const overlay = document.createElement('div') //creates the coverlay
 overlay.id = 'source-overlay'
 
-const overlayExitBtn = document.createElement('button')
+const overlayExitBtn = document.createElement('button')// creates the exit buttion from the overlay
 overlayExitBtn.id = 'source-overlay-exit-btn'
 overlayExitBtn.textContent = 'X'
-overlayExitBtn.addEventListener('click', () => overlay.remove())
+overlayExitBtn.addEventListener('click', () => overlay.remove()) // once clicked exit overlay
 overlay.appendChild(overlayExitBtn)
 
 //Creates source buttons
