@@ -1,0 +1,43 @@
+.phone {
+  position: fixed;
+  height: 80vh;
+  aspect-ratio: 3/5;
+  background-color: black;
+  border-radius: 30px;
+  padding: 2vh;
+}
+
+.screen {
+  background-color: lightblue;
+  width: 100%;
+  height: 100%;
+}
+
+button {
+  font-size: 2em;
+}
+
+.source-container {
+  width: 100%;
+  display: flex;
+
+}
+
+#source-overlay {
+  position: fixed;
+  height: 80vh;
+  aspect-ratio: 3/5;
+  background-color: #AAAAAAAA;
+  padding: 2vh;
+  color: blue;
+  text-align: center;
+
+  z-index: 100;
+  display: flex;
+
+}
+
+#source-overlay-exit-btn {
+  height: 2em;
+  width: 2em;
+}
