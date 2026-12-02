@@ -21,14 +21,15 @@ overlayExitBtn.textContent = 'X'
 overlayExitBtn.addEventListener('click', () => overlay.remove())
 overlay.appendChild(overlayExitBtn)
 
-sources.forEach(({ title, text }) => {
-  const btn = document.createElement('button')
-  btn.className = `source-btn ${title}`
-  btn.textContent = title
+//Creates source buttons
+sources.forEach(({ title, text }) => { //Loops through the questions table
+  const btn = document.createElement('button') //Create a button element
+  btn.className = `source-btn ${title}` //Adds the name to the button
+  btn.textContent = title //Adds the name of the button as the title of the overlay
   btn.addEventListener('click', () => {
-    overlay.querySelector('p')?.remove()
-    const p = document.createElement('p')
-    p.textContent = text
+    overlay.querySelector('p')?.remove() //Deletes the p element (text box) so they don't start stacking up (created below)
+    const p = document.createElement('p') //Creates a text box
+    p.textContent = text //Populate the text box with the full source
     overlay.appendChild(p)
     document.body.appendChild(overlay)
   })
