@@ -15,6 +15,7 @@ document.querySelector('.statement').textContent = statement
 const overlay = document.createElement('div') //creates the coverlay
 overlay.id = 'source-overlay'
 
+//Creates exit button
 const overlayExitBtn = document.createElement('button')// creates the exit buttion from the overlay
 overlayExitBtn.id = 'source-overlay-exit-btn'
 overlayExitBtn.textContent = 'X'
