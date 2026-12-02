@@ -35,12 +35,15 @@ overlayExitBtn.addEventListener(
 overlayExitBtn.innerHTML = "X" //Creates a new HTML button element
 overlay.appendChild(overlayExitBtn) //Attaches HTML element as a child of the overlay class
 
-
+//Code for source buttons
 sources.forEach(({ title, text }) => { //Iterates through every object in the sources array
-  const btn = document.createElement("button") //Creates a button
+  //Creates a button for each source in the array
+  const btn = document.createElement("button")
   btn.className = `source-btn ${title}`
   btn.innerHTML = title
-  btn.addEventListener('click', (event) => {
+  btn.addEventListener(
+    'click', 
+    (event) => {
     console.log(text)
     overlay.appendChild(text)
     document.body.appendChild(overlay);
