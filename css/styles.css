@@ -3,41 +3,93 @@
   height: 80vh;
   aspect-ratio: 3/5;
   background-color: black;
+  corner-shape: squircle;
   border-radius: 30px;
-  padding: 2vh;
+  padding: 4vh 2vh;
 }
 
 .screen {
-  background-color: lightblue;
+  background-color: lightgray;
   width: 100%;
   height: 100%;
 }
 
-button {
+.statement {
   font-size: 2em;
 }
 
-.source-container {
+
+.source-btn-container {
   width: 100%;
   display: flex;
-
+  justify-content: space-evenly;
 }
 
-#source-overlay {
+.source-btn {
+  aspect-ratio: 1/1;
+  font-size: 1em;
+}
+
+.answer-btn-container {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+#webpage-screen {
   position: fixed;
   height: 80vh;
   aspect-ratio: 3/5;
   background-color: #AAAAAAAA;
   padding: 2vh;
-  color: blue;
   text-align: center;
 
   z-index: 100;
-  display: flex;
+  display: grid;
 
 }
 
-#source-overlay-exit-btn {
+.webpage-heading {
+  height: 3em;
+  display: grid;
+  grid-template-columns: 3em auto 3em;
+  background-color: grey;
+  padding: 0.4em;
+  gap: 0.4em
+}
+
+.webpage-url {
+  margin: 0;
+  text-align: center;
+  display: grid;
+  place-items: center;
+  background-color: lightgrey;
+  border-radius: 1em;
+  font-size: 1.5em;
+  overflow: hidden;
+  white-space: nowrap;
+  padding-left: 0.5em;
+}
+
+.webpage-title {
+  margin: 0;
+  text-align: center;
+  display: grid;
+  place-items: center;
+  background-color: lightgrey;
+  border-radius: 1em;
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.webpage-text {
+  padding: 1em 2.5em;
+}
+
+.webpage-exit-btn {
+  font-size: 1em;
+  outline: none;
   height: 2em;
-  width: 2em;
+  aspect-ratio: 1/1;
+  justify-self: center;
 }
