@@ -14,6 +14,36 @@
   height: 100%;
 }
 
+.main-screen {
+  padding: 1em;
+  display: grid;
+  grid-template-rows: 1fr 1fr 6fr 2vh;
+  height: 100%;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  width: 100%;
+  align-items: center;
+  text-align: center;
+  font-size: 3em;
+
+}
+
+.play-btn-container {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.play-btn {
+  padding: 0.5em 1em;
+  font-size: 1.5em;
+  align-content: center;
+}
+
 .statement {
   font-size: 2em;
 }
@@ -34,6 +64,17 @@
   width: 100%;
   display: flex;
   justify-content: space-evenly;
+}
+
+.main-screen-btn-container {
+  padding: 2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main-screen-btn {
+  height: 100%;
 }
 
 #webpage-screen {

@@ -20,6 +20,10 @@ const { statement, sources, correctAnswer } = questions[0]
 
 const screen = document.querySelector('.screen')
 
+function gotoMainScreen() {
+  screen.replaceChildren(mainScreen)
+}
+
 // Set screen to question screen
 function gotoQuestionScreen() {
   screen.replaceChildren(questionScreen)
@@ -45,6 +49,24 @@ function checkAnswer(answer) {
 
 }
 
+// Create main screen
+const mainScreen = document.createElement("div")
+mainScreen.className = "main-screen"
+mainScreen.innerHTML = `
+  <h1 class="title">AI PI</h1>
+  <p>Find the fake sources</p>
+  <div class="play-btn-container">
+    <button class="play-btn">Play</button>
+  </div> 
+  `
+
+// Set play button callback
+const playBtn = mainScreen.querySelector(".play-btn")
+playBtn.addEventListener("click", () => {
+  gotoQuestionScreen()
+})
+
+
 // Create question screen
 const questionScreen = document.createElement("div")
 questionScreen.className = "question-screen"
@@ -61,9 +83,12 @@ questionScreen.innerHTML = `
   <div class="answer-btn-container">
   </div>
   <div class="answer-response"></div>
+  <div class="main-screen-btn-container"> 
+    <button class="main-screen-btn">Back to main screen</button>
+  </div>
 `
 
-//Creates and adds source buttons to question screen for each source
+// Creates and adds source buttons to question screen for each source
 const sourceBtnContainer = questionScreen.querySelector('.source-btn-container')
 sources.forEach(({ url, title, text }) => {
   const btn = document.createElement('button')
@@ -97,6 +122,9 @@ falseBtn.textContent = "False"
 falseBtn.addEventListener("click", () => { checkAnswer(false) })
 answerBtnContainer.appendChild(falseBtn)
 
+// Set callbck for main screen button
+const mainScreenBtn = questionScreen.querySelector(".main-screen-btn")
+mainScreenBtn.addEventListener("click", () => gotoMainScreen())
 
 // Creates webpage screen
 const webpageScreen = document.createElement('div')
@@ -121,4 +149,4 @@ webpageExitBtn.addEventListener('click',
 
 
 // Sets initial screen
-gotoQuestionScreen()
+gotoMainScreen()
