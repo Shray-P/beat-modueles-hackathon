@@ -1,0 +1,24 @@
+import { screen } from "./main.js"
+import { gotoQuestionScreen } from "./questionScreen.js"
+
+// Set screen to main screen
+export function gotoMainScreen() {
+  screen.replaceChildren(mainScreen)
+}
+
+// Create main screen
+const mainScreen = document.createElement("div")
+mainScreen.className = "main-screen"
+mainScreen.innerHTML = `
+  <h1 class="title">AI PI</h1>
+  <p>Find the fake sources</p>
+  <div class="play-btn-container">
+    <button class="play-btn">Play</button>
+  </div> 
+  `
+
+// Set play button callback
+const playBtn = mainScreen.querySelector(".play-btn")
+playBtn.addEventListener("click", () => {
+  gotoQuestionScreen()
+})
