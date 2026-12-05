@@ -1,0 +1,8 @@
+Todo:
+- Instruction screen right after the main screen
+    - Jude
+
+- More research 
+    - More sources and more AI statements
+
+-  API key to generate hallucinated AI statements
