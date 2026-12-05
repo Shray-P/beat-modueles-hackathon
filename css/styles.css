@@ -44,6 +44,16 @@
   align-content: center;
 }
 
+.status {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0 1em;
+}
+
+.status>*:nth-child(even) {
+  text-align: right;
+}
+
 .statement {
   font-size: 2em;
 }
@@ -66,9 +76,9 @@
   justify-content: space-evenly;
 }
 
-.main-screen-btn-container {
-  padding: 2em;
-  display: flex;
+.navigation-btn-container {
+  padding: 1em;
+  display: grid;
   align-items: center;
   justify-content: center;
 }
