@@ -6,3 +6,6 @@ Todo:
     - More sources and more AI statements
 
 -  API key to generate hallucinated AI statements
+
+- level 2 shows some irrelevant sources
+- level 3 half true statements
