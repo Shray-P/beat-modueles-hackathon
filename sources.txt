@@ -1,3 +1,44 @@
-Source 2:
+Statement 2:
+Dolphins are a type of fish (false - they are actually marine mammals).
 
-Source 3:
+Statement 3:
+William Shakespeare was a British poet (true), born in London (false - he actually was born in ).
+
+
+Sources for statement 2:
+Source 1 (irrelevant source): https://www.nationalgeographic.com/animals/mammals/facts/dolphins
+There are 36 dolphin species, found in every ocean. Most dolphins are marine and live in the ocean or brackish waters along coastlines. 
+There are a few species, however, like the South Asian river dolphin and the Amazon river dolphin, or boto, that live in freshwater streams and rivers.
+The largest dolphin, the orca, can grow to be over 30 feet long. The smallest, the Maui dolphin, is just five feet long.
+
+Source 2: https://au.whales.org/whales-dolphins/how-are-dolphins-different-from-fish/
+Dolphins vary from fish in a number of ways. 
+Both dolphins and fish have adapted to live their whole lives in the water, both have streamlined bodies and fins. 
+But, dolphins are mammals and so they need to regularly visit the surface to breathe air to survive, otherwise they would drown. 
+Fish on the other hand extract oxygen from the water and do not need to surface.
+
+Source 3: https://www.fisheries.noaa.gov/dolphins-porpoises
+Dolphins and porpoises are at the top of the food chain and play an important role in the overall balance of the marine environment. 
+They belong to a group of marine mammals called cetaceans. 
+Marine mammals in the cetacean family include whales, dolphins, and porpoises. 
+These animals are often referred to as “sentinels” of ocean health providing insight into marine ecosystem dynamics.
+
+
+Sources for statement 3:
+Source 1: https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/william-shakespeare-biography/
+William Shakespeare was a renowned English poet, playwright, and actor born in 1564 in Stratford-upon-Avon. 
+His birthday is most commonly celebrated on 23 April (see When was Shakespeare born), which is also believed to be the date he died in 1616.
+Shakespeare’s plays are perhaps his most enduring legacy, but they are not all he wrote. 
+Shakespeare’s poems also remain popular to this day. 
+
+Source 2 (More complex source): https://www.biography.com/authors-writers/william-shakespeare
+No birth records exist, but an old church record indicates that William Shakespeare was baptized at Holy Trinity Church in Stratford-upon-Avon in England. 
+It is believed he was born on or near April 23, 1564, and this is the date scholars acknowledge as Shakespeare’s birthday. 
+Located about 100 miles northwest of London, Stratford-upon-Avon was a bustling market town along the River Avon and bisected by a country road during Shakespeare’s time. 
+Today, the city is part of the United Kingdom.
+
+Source 3: https://www.history.com/this-day-in-history/april-23/william-shakespeare-born
+The great English dramatist and poet William Shakespeare is born in Stratford-upon-Avon on April 23, 1564—at least, by historians' best reckoning. 
+It is impossible to be certain the exact day on which he was born, but church records show that he was baptized on April 26, and three days was a customary amount of time to wait before baptizing a newborn. 
+Shakespeare’s date of death is conclusively known, however: it was April 23, 1616. 
+He was 52 years old and had retired to Stratford three years before.

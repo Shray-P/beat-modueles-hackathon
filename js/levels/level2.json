@@ -1,17 +1,22 @@
 {
   "questions": [
     {
-      "statement": "Statement 1",
+      "statement": "Dolphins are a type of fish",
       "sources": [
         {
-          "url": "url1",
-          "title": "title1",
-          "text": "text1"
+          "url": "https://www.nationalgeographic.com/animals/mammals/facts/dolphins",
+          "title": "Dolphins",
+          "text": "There are 36 dolphin species, found in every ocean. Most dolphins are marine and live in the ocean or brackish waters along coastlines."
         },
         {
-          "url": "url2",
-          "title": "title2",
-          "text": "text2"
+          "url": "https://au.whales.org/whales-dolphins/how-are-dolphins-different-from-fish/",
+          "title": "How are dolphins different from fish?",
+          "text": "Dolphins vary from fish in a number of ways. But, dolphins are mammals and so they need to regularly visit the surface to breathe air to survive, otherwise they would drown. Fish on the other hand extract oxygen from the water and do not need to surface."
+        },
+        {
+           "url": "https://www.fisheries.noaa.gov/dolphins-porpoises",
+          "title": "Dolphins & Porpoises",
+          "text": "Dolphins and porpoises are at the top of the food chain and play an important role in the overall balance of the marine environment. They belong to a group of marine mammals called cetaceans."
         }
       ],
       "correctAnswer": false
