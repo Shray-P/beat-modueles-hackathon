@@ -1,17 +1,22 @@
 {
   "questions": [
     {
-      "statement": "Statement 1",
+      "statement": "William Shakespeare was a British poet, and was born in London.",
       "sources": [
         {
-          "url": "url1",
-          "title": "title1",
-          "text": "text1"
+          "url": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/william-shakespeare-biography/",
+          "title": "William Shakespeare Biography",
+          "text": "William Shakespeare was a renowned English poet, playwright, and actor born in 1564 in Stratford-upon-Avon. His birthday is most commonly celebrated on 23 April (see When was Shakespeare born), which is also believed to be the date he died in 1616."
         },
         {
-          "url": "url2",
-          "title": "title2",
-          "text": "text2"
+          "url": "https://www.biography.com/authors-writers/william-shakespeare",
+          "title": "William Shakespeare",
+          "text": "No birth records exist, but an old church record indicates that William Shakespeare was baptized at Holy Trinity Church in Stratford-upon-Avon in England. It is believed he was born on or near April 23, 1564, and this is the date scholars acknowledge as Shakespeare's birthday."
+        },
+        {
+          "url": "https://www.history.com/this-day-in-history/april-23/william-shakespeare-born",
+          "title": "William Shakespeare born",
+          "text": "It is impossible to be certain the exact day on which he was born, but church records show that he was baptized on April 26, and three days was a customary amount of time to wait before baptizing a newborn. The great English dramatist and poet William Shakespeare is born in Stratford-upon-Avon on April 23, 1564—at least, by historians' best reckoning."
         }
       ],
       "correctAnswer": false
