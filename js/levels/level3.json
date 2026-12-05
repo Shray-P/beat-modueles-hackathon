@@ -1,0 +1,36 @@
+{
+  "questions": [
+    {
+      "statement": "Statement 1",
+      "sources": [
+        {
+          "url": "url1",
+          "title": "title1",
+          "text": "text1"
+        },
+        {
+          "url": "url2",
+          "title": "title2",
+          "text": "text2"
+        }
+      ],
+      "correctAnswer": false
+    },
+    {
+      "statement": "Statement 2",
+      "sources": [
+        {
+          "url": "url1",
+          "title": "title1",
+          "text": "text1"
+        },
+        {
+          "url": "url2",
+          "title": "title2",
+          "text": "text2"
+        }
+      ],
+      "correctAnswer": true
+    }
+  ]
+}

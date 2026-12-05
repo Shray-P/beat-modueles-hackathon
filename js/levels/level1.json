@@ -1,0 +1,36 @@
+{
+  "questions": [
+    {
+      "statement": "Goldfish only have a three-second memory",
+      "sources": [
+        {
+          "url": "www.goldfish.org",
+          "title": "Goldfish in the sea",
+          "text": "Goldfish are able to retain a spatial memory for at least six months, solving the task with increasing speed despite not performing the task for long periods of time!"
+        },
+        {
+          "url": "www.underwater-articles.co.uk",
+          "title": "Underwater articles",
+          "text": "Goldfish have a memory span of at least three months and can distinguish between different shapes, colors, and sounds!"
+        }
+      ],
+      "correctAnswer": false
+    },
+    {
+      "statement": "Statement 2",
+      "sources": [
+        {
+          "url": "url1",
+          "title": "title1",
+          "text": "text1"
+        },
+        {
+          "url": "url2",
+          "title": "title2",
+          "text": "text2"
+        }
+      ],
+      "correctAnswer": true
+    }
+  ]
+}

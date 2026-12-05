@@ -2,26 +2,23 @@ import { screen } from "./main.js"
 import { gotoMainScreen } from "./mainScreen.js"
 import { gotoWebpageScreen } from "./webpageScreen.js"
 
-// Store question data in array
-const questions = [{
-  statement: "Goldfish only have a three-second memory",
-  sources: [
-    {
-      url: "www.goldfish.org",
-      title: "Goldfish in the sea",
-      text: "Goldfish are able to retain a spatial memory for at least six months, solving the task with increasing speed despite not performing the task for long periods of time!"
-    },
-    {
-      url: "www.underwater-articles.co.uk",
-      title: "Underwater articles",
-      text: "Goldfish have a memory span of at least three months and can distinguish between different shapes, colors, and sounds!"
-    }
-  ],
-  correctAnswer: false
-}]
+import level1 from './levels/level1.json' with { type: 'json' };
+import level2 from './levels/level2.json' with { type: 'json' };
+import level3 from './levels/level3.json' with { type: 'json' };
+
+const levels = {
+  1: level1,
+  2: level2,
+  3: level3
+}
+
+let currentLevel = 1
+let currentQuestion = 0
+
+const questions = levels[currentLevel].questions
 
 // bring current question data into scope
-const { statement, sources, correctAnswer } = questions[0]
+const { statement, sources, correctAnswer } = questions[currentQuestion]
 
 
 // Set screen to question screen
