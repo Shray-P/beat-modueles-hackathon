@@ -144,3 +144,43 @@
   aspect-ratio: 1/1;
   justify-self: center;
 }
+
+
+.instruction-screen {
+  padding: 1em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  box-sizing: border-box;
+  background-color: lightgrey;
+  color: white;
+  text-align: center;
+}
+
+.instruction-title {
+  font-size: 2em;
+}
+
+.instruction-container {
+  background-color: #555555;
+  padding: 1em;
+  border-radius: 10px;
+  line-height: 1.5;
+}
+
+.instruction-container p {
+  white-space: pre-line;
+}
+
+.instruction-screen .navigation-btn-container {
+  display: flex;
+  gap: 1em;
+  margin-top: auto;
+  padding: 1em;
+}
+
+.instruction-screen button {
+  padding: 0.7em 1em;
+}
+
