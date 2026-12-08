@@ -12,7 +12,7 @@ mainScreen.className = "main-screen"
 
 mainScreen.innerHTML = `
   <h1 class="title">AI PI</h1>
-  <p>Find the fake sources</p>
+  <span class="main-screen-img"></span>
   <div class="play-btn-container">
     <button class="play-btn big-button">Play</button>
   </div>

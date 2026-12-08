@@ -111,7 +111,7 @@ button:active {
   left: 50%;
   transform: translate(-50%, -50%);
   height: 80vh;
-  aspect-ratio: 3/5;
+  aspect-ratio: 9/17;
   background-color: black;
   corner-shape: squircle;
   border-radius: 30px;
@@ -159,7 +159,7 @@ button:active {
 
 .main-screen {
   display: grid;
-  grid-template-rows: 2fr 1fr 6fr auto;
+  grid-template-rows: 2fr 11fr 1fr 6fr auto;
   height: 100%;
   text-align: center;
 }
@@ -172,7 +172,14 @@ button:active {
   font-size: 3em;
   align-items: center;
   justify-content: center;
-  color: var(--text-primary);
+  color: var(--blue);
+}
+
+.main-screen-img {
+  background-image: url("../assets/main-screen.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 80% auto;
 }
 
 .play-btn-container {
