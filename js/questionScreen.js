@@ -6,7 +6,6 @@ import level1 from './levels/level1.json' with { type: 'json' };
 import level2 from './levels/level2.json' with { type: 'json' };
 import level3 from './levels/level3.json' with { type: 'json' };
 
-
 // Store level and question data
 const levels = [
   level1,
@@ -61,6 +60,7 @@ export function gotoQuestionScreen() {
   nextQuestionBtn.disabled = true
 
   screen.replaceChildren(questionScreen)
+  screen.scrollTo({ top: 0 });
 }
 
 // Check the users answer and display response
@@ -129,15 +129,17 @@ questionScreen.innerHTML = `
 const answerBtnContainer = questionScreen.querySelector(".answer-btn-container")
 
 // Create and add true button
+
 const trueBtn = document.createElement("button")
-trueBtn.className = "answer-btn"
+trueBtn.className = "answer-btn true"
+console.log(trueBtn.style)
 trueBtn.textContent = "True"
 trueBtn.addEventListener("click", () => { checkAnswer(true) })
 answerBtnContainer.appendChild(trueBtn)
 
 // Create and add false button
 const falseBtn = document.createElement("button")
-falseBtn.className = "answer-btn"
+falseBtn.className = "answer-btn false"
 falseBtn.textContent = "False"
 falseBtn.addEventListener("click", () => { checkAnswer(false) })
 answerBtnContainer.appendChild(falseBtn)

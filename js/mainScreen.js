@@ -14,7 +14,7 @@ mainScreen.innerHTML = `
   <h1 class="title">AI PI</h1>
   <p>Find the fake sources</p>
   <div class="play-btn-container">
-    <button class="play-btn">Play</button>
+    <button class="play-btn big-button">Play</button>
   </div>
 `
 

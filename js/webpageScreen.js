@@ -20,7 +20,7 @@ const webpageScreen = document.createElement('div')
 webpageScreen.class = 'webpage-screen'
 webpageScreen.innerHTML = `
   <div class="webpage-heading">
-    <span></span>
+    <span class="web-icon"></span>
     <span class="webpage-url"></span> 
     <button class="webpage-exit-btn"></button>
   </div>
