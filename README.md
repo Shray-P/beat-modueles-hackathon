@@ -25,6 +25,9 @@ The goal of AI PI is to test and develop your ability to:
 - Avoid making assumptions based on headlines or appearances.
 - Identify when evidence does not support a given statement.
 
+## Finite State Machine
+![Game Logo](images/FSM.png)
+
 ## What Makes It Interesting?
 
 Some statements may sound completely ridiculous but turn out to be true. Others may initially appear convincing, only for the sources to reveal otherwise.
