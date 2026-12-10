@@ -69,7 +69,7 @@ function checkAnswer(answer) {
 
   const message = correct ? "Correct!" : "Incorrect"
 
-  score += correct ? 1 : 0
+  score += correct ? 10 : 0
 
   const ansResp = questionScreen.querySelector(".answer-response")
   ansResp.textContent = message
