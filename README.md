@@ -35,7 +35,7 @@ You cannot rely solely on what you already know or what sounds plausible. You ha
 
 ## Technologies Used
 
-*Add the technologies used to build the game here.*
+Languages used: HTML, CSS, JavaScript
 
 ## Getting Started
 
