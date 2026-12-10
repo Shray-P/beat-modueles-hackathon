@@ -36,15 +36,6 @@ You cannot rely solely on what you already know or what sounds plausible. You ha
 ## Technologies Used
 
 Languages used: HTML, CSS, JavaScript
-
-## Getting Started
-
-*Add installation and execution instructions here once the project setup is finalised.*
-
-## Future Improvements
-
-*This section can be updated as the game develops.*
-
 ---
 
 **AI PI – Question everything. Trust the evidence.**
