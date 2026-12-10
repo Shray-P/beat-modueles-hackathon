@@ -22,20 +22,22 @@
       "correctAnswer": false
     },
     {
-      "statement": "Statement 2",
+      "statement": "Humans only use 10% of their brains",
       "sources": [
         {
-          "url": "url1",
-          "title": "title1",
-          "text": "text1"
+          "url": "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/?utm_source",
+          "title": "Hungry brain?",
+          "text": "All of our brain is constantly in use and consumes a tremendous amount of energy,” Halgren says. “Despite making up only two percent of our body weight, it devours 20 percent of our calories. This doesn't appear to change significantly with different tasks, from typing on a computer to doing yoga. “Even while we sleep, our entire brain remains intensely active."
+
+
         },
         {
-          "url": "url2",
-          "title": "title2",
-          "text": "text2"
+          "url": "https://www.livescience.com/health/neuroscience/do-we-really-use-only-10-of-our-brains?utm_source",
+          "title": "everyone jokes about the brain",
+          "text": "It's just such a funny myth, said Julie Fratantoni, a cognitive neuroscientist and head of operations for The BrainHealth Project at the University of Texas at Dallas' Center for BrainHealth. For starters, she's not even sure if 10% refers to volume or something else: Is it 10% of energy metabolism? Is it 10% of electrical activity? Is it blood oxygenation levels? This myth is so pervasive that students ask about it."
         }
       ],
-      "correctAnswer": true
+      "correctAnswer": false
     }
   ]
 }

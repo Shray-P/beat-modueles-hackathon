@@ -22,17 +22,22 @@
       "correctAnswer": false
     },
     {
-      "statement": "Statement 2",
+      "statement": "A human has more than five senses.",
       "sources": [
         {
-          "url": "url1",
-          "title": "title1",
-          "text": "text1"
+          "url": "https://my.clevelandclinic.org/health/articles/sensory-organs?utm_source",
+          "title": "Your senses may fool you",
+          "text": "Experts agree there are definitely more senses than the basic five. But there's some disagreement on the true number. Most experts say it's around eight or nine. But some contend there are even more senses than that. Depending on who you ask, the number can go as high as 53."
         },
         {
-          "url": "url2",
-          "title": "title2",
-          "text": "text2"
+          "url": "https://www.scientificamerican.com/article/multisensory-perception/?utm_source",
+          "title": "teamwork makes the dream work",
+          "text": "Our five senses sight, hearing, touch, taste and smell seem to operate independently, as five distinct modes of perceiving the world. In reality, however, they collaborate closely to enable the mind to better understand its surroundings. We can become aware of this collaboration under special circumstances."
+        },
+        {
+          "url": "https://SenseKnowledgeFromJude.com/article/senseofbalnce",
+          "title": "Don't fall over yourself",
+          "text": "Have you ever heard or the saying 'Don't lose your sense of balance'. This isn't just a saying, you do have a sense that affects your balance, without this sense you would continuously fallover"
         }
       ],
       "correctAnswer": true

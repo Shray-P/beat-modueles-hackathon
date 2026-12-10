@@ -1,7 +1,7 @@
 {
   "questions": [
     {
-      "statement": "Goldfish only have a three-second memory",
+      "statement": "Goldfish only have a 3 second memory",
       "sources": [
         {
           "url": "www.goldfish.org",
@@ -17,17 +17,17 @@
       "correctAnswer": false
     },
     {
-      "statement": "Statement 2",
+      "statement": "A day on Venus is longer than a year on Venus",
       "sources": [
         {
-          "url": "url1",
-          "title": "title1",
-          "text": "text1"
+          "url": "https://science.nasa.gov/venus/venus-facts/?utm_source",
+          "title": "Time in space",
+          "text": "For one thing, your “day” on Venus would be 243 Earth days long — longer even than a Venus year (one trip around the Sun), which takes only 225 Earth days. For another, because of the planet's extremely slow rotation, sunrise to sunset would take 117 Earth days."
         },
         {
-          "url": "url2",
-          "title": "title2",
-          "text": "text2"
+          "url": "https://aeronomy.be/en/encyclopedia/venus-backwards-rotation-and-orbital-period?utm_source",
+          "title": "Your birthday is every day on Venus",
+          "text": "So, the planet takes 243 days to turn on its axis and 224.7 days to orbit the Sun : a year on Venus is therefore shorter than a sidereal day"
         }
       ],
       "correctAnswer": true
